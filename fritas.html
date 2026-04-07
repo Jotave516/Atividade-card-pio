@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cardápio Lanchonete Batatop</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(white, gray);
+      margin: 0;
+    }       
+
+    h1 {
+      text-align: center;
+      background-color: black;
+      color: white;
+      padding: 25px;
+      margin:0;
+    }
+
+    .container {
+      display: flex;
+      gap: 20px;
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 10px;
+    }
+
+    .caixa {
+      flex: 1;
+      background-color: white;
+      padding: 15px;
+      border: 1px solid whitesmoke;
+    }
+
+    h2 {
+      border-bottom: 1px solid whitesmoke;
+      padding-bottom: 5px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 20px;
+      padding: 10px;
+      border: 1px solid white;
+    }
+
+    img {
+      width: 100%;
+      max-width: 250px;
+      display: block;
+      margin-top: 10px;
+      border-radius: 5px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #999;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: white;
+    }
+  </style>
+
+</head>
+<body>
+
+  <h1>Lanchonete Batatop</h1>
+
+  <div class="container">
+    <div class="caixa">
+      <h2>Cardápio</h2>
+      <ul>
+        <li>
+          Batata frita tradicional
+          <img src="https://static.itdg.com.br/images/640-400/150ba2d5d2874bed8561dd8edbdc1323/164773-original.jpg">
+        </li>
+
+        <li>
+          Batata frita com cheddar
+          <img src="https://vaicomprando.com.br/_core/_uploads/102/2022/07/11351907225c2gdfh367.jpg">
+        </li>
+
+        <li>
+          Batata frita com bacon + cheddar
+          <img src="https://receitason.com/wp-content/uploads/2024/09/Porcao-de-batata-frita-com-bacon-e-queijo-cheddar-1024x576.jpg.webp">
+        </li>
+
+        <li>
+          Batata frita com nuggets
+          <img src="https://img.freepik.com/fotos-premium/batatas-fritas-com-nuggets-de-frango-em-um-prato-com-salada-sobre-uma-mesa-de-madeira_352212-1133.jpg">
+        </li>
+      </ul>
+    </div>
+
+    <div class="caixa">
+      <h2>Valores</h2>
+      <table>
+        <tr>
+          <th>Produto</th>
+          <th>Preço</th>
+        </tr>
+
+        <tr>
+          <td>Tradicional</td>
+          <td>R$ 10</td>
+        </tr>
+
+        <tr>
+          <td>Cheddar</td>
+          <td>R$ 14</td>
+        </tr>
+
+        <tr>
+          <td>Bacon + Cheddar</td>
+          <td>R$ 18</td>
+        </tr>
+        <tr>
+
+          <td>Fritas + nuggets</td>
+          <td>R$ 15</td>
+        </tr>
+      </table>
+
+    </div>  
+
+</body>
+</html>
